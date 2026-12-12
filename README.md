@@ -1,0 +1,1 @@
+# Tripode-manos
