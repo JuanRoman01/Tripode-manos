@@ -1,0 +1,24 @@
+# --- Cámara y comunicación ---
+camera_url: "http://10.49.232.80:8080/video"
+serial_port: "COM9"
+baudrate: 115200            # debe coincidir con Serial.begin en el .ino
+
+# --- Procesamiento ---
+img_width: 640
+img_height: 480
+
+# --- Gesto ---
+deadzone: 0.35              # zona muerta del error normalizado (0 a 1)
+suavizado_alpha: 0.4        # filtro exponencial: mayor = más reactivo, menor = más suave
+
+# --- Servo (deben coincidir con el .ino) ---
+angulo_inicial: 90
+angulo_min: 20
+angulo_max: 160
+invertir_giro: true       # ponlo en true si el trípode gira al lado contrario
+
+# --- PID (salida = velocidad en grados/s) ---
+pid:
+  kp: 60.0
+  ki: 0.0
+  kd: 1.0
